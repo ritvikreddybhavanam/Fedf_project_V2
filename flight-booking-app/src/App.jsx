@@ -18,7 +18,7 @@ import AdminAnalytics from "./pages/Admin/AdminAnalytics/AdminAnalytics.jsx";
 
 function App() {
     return (
-        <BrowserRouter>
+        <BrowserRouter basename="/flight-booking-app">
             <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/register" element={<RegisterPage />} />
@@ -33,8 +33,8 @@ function App() {
                 <Route path="/admin" element={<AdminDashboard />} />
                 <Route path="/admin/bookings" element={<AdminBookings />} />
                 <Route path="/admin/flights" element={<AdminFlights />} />
-                <Route path="admin/users" element={<AdminUsers />} />
-                <Route path="admin/analytics" element={<AdminAnalytics />} />
+                <Route path="/admin/users" element={<AdminUsers />} />
+                <Route path="/admin/analytics" element={<AdminAnalytics />} />
             </Routes>
         </BrowserRouter>
     );
